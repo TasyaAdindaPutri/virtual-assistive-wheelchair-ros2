@@ -862,8 +862,6 @@ Melalui proyek ini, konsep komunikasi Publisher dan Subscriber, pembuatan packag
 2. ROS 2 — Creating a Package: https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
 3. ROS 2 — Understanding Topics: https://docs.ros.org/en/jazzy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html
 4. Pygame Documentation: https://www.pygame.org/docs/
-5. ROS-ESP32-Project: https://github.com/angelabertha/ROS-ESP32-Project
-6. ROS2-ESP32-Smart-Assistive-Cane: https://github.com/NadiraAuliviaAzZahra/ROS2-ESP32-Smart-Assistive-Cane
 
 Repository contoh digunakan sebagai referensi struktur dan penyusunan dokumentasi. Implementasi sistem dalam repository ini disesuaikan dengan proyek Virtual Assistive Wheelchair.
 
