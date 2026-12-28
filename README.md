@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="wheelchair-tech-stack.png" width="100%">
+</p>
 # Virtual Assistive Wheelchair: Simulasi Sistem Kendali Kursi Roda Berbasis ROS 2
 
 ## Deskripsi Proyek
