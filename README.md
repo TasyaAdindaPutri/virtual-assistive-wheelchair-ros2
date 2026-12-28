@@ -28,6 +28,12 @@ Proyek ini diharapkan dapat menjadi simulasi sederhana penerapan ROS 2 dalam tek
 - Pygame
 - Keyboard / Joystick (opsional)
 
+## LANGKAH-LANGKAH PEMBUATAN SISTEM
+
+1. Persiapan Komponen
+   No.	Komponen	Jumlah	Fungsi
+
+   
 ## Anggota Kelompok
 
 | No. | Nama | NIM |
