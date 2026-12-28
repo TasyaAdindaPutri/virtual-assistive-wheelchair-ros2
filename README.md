@@ -284,9 +284,9 @@ Selain itu, terdapat:
 
 ## 7.3 Tampilan Hasil Proyek
 
-![Virtual Assistive Wheelchair Simulation](docs/images/simulation-gui.jpg)
-*Gambar 1. Tampilan Controller dan Hospital Simulation pada proyek Virtual Assistive Wheelchair.*
+![Virtual Assistive Wheelchair](./Virtual%20Assistive%20Wheelchair.png)
 
+*Gambar 1. Tampilan Controller dan Hospital Simulation.*
 ---
 
 # 8. INSTALASI DAN PERSIAPAN SISTEM
