@@ -687,10 +687,9 @@ Subscription count: 1
 
 ## 12.5 Hasil Visualisasi
 
-![Simulation GUI](docs/images/simulation-gui.jpg)
+![Simulation GUI](./Virtual%20Assistive%20Wheelchair.png)
 
 *Gambar 2. Hasil visualisasi Controller dan Hospital Simulator.*
-
 ---
 
 # 13. RQT GRAPH
