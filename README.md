@@ -722,7 +722,7 @@ Pada jendela RQT Graph:
 
 ## 13.2 Hasil RQT Graph
 
-![RQT Graph Result](docs/images/rqt-graph-result.jpg)
+![Hasil RQT Graph](./RQT_graph_ROS2.png)
 
 *Gambar 3. Hasil RQT Graph yang memperlihatkan hubungan komunikasi antar-Node.*
 
