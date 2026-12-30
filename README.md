@@ -745,7 +745,7 @@ Keterangan:
 
 ## 13.3 Dokumentasi Pengujian RQT Graph
 
-![Hasil RQT Graph](RQT_graph_ROS2.png)
+![Hasil RQT Graph](RQT%20graph_ROS2.png)
 
 *Gambar 4. RQT Graph yang dijalankan pada lingkungan Ubuntu 24.04.*
 
