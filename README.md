@@ -687,7 +687,7 @@ Subscription count: 1
 
 ## 12.5 Hasil Visualisasi
 
-![Hasil Visualisasi Virtual Assistive Wheelchair](./Visualisasi%20Virtual%20Assistive%20Wheelchair.webp)
+![Hasil Visualisasi Virtual Assistive Wheelchair](./Visualisasi%20Virtual%20Assistive%20Wheelchair.png)
 
 *Gambar 2. Hasil visualisasi Controller dan Hospital Simulator.*
 ---
