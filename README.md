@@ -26,24 +26,22 @@ Institut Teknologi Sumatera (ITERA)
 
 1. Profil Kelompok
 2. Pendahuluan
-3. Tujuan dan Manfaat
-4. Deskripsi Proyek
-5. Perangkat dan Software
-6. Arsitektur Sistem
-7. Implementasi ROS 2
-8. Desain dan Implementasi GUI
-9. Instalasi dan Persiapan Sistem
-10. Pembuatan Workspace dan Package
-11. Implementasi Source Code
-12. Cara Menjalankan Sistem
-13. Struktur Folder Package
-14. Pengujian Sistem
-15. RQT Graph
-16. Kendala dan Troubleshooting
-17. Keterbatasan dan Pengembangan
-18. Video Demonstrasi
-19. Kesimpulan
-20. Referensi
+3. Deskripsi Proyek
+4. Perangkat dan Software
+5. Arsitektur Sistem
+6. Implementasi ROS 2
+7. Desain dan Implementasi GUI
+8. Instalasi dan Persiapan Sistem
+9. Pembuatan Workspace dan Package
+10. Implementasi Source Code
+11. Cara Menjalankan Sistem
+12. Pengujian Sistem
+13. RQT Graph
+14. Kendala dan Troubleshooting
+15. Keterbatasan dan Pengembangan
+16. Video Demonstrasi
+17. Kesimpulan
+18. Referensi
 
 ---
 
