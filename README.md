@@ -705,7 +705,7 @@ Kedua file tersebut merupakan implementasi Node Publisher dan Subscriber yang di
 ![Tree Folder Package](./tree%20folder%20package_ROS2.png)
 
 *Gambar 3. Struktur folder package virtual_wheelchair pada workspace ROS 2 Jazzy.*
-
+---
 
 # 14. RQT GRAPH
 
@@ -739,7 +739,7 @@ Pada jendela RQT Graph:
 
 ![Hasil RQT Graph](./RQT_graph_ROS2.png)
 
-*Gambar 3. Hasil RQT Graph yang memperlihatkan hubungan komunikasi antar-Node.*
+*Gambar 4. Hasil RQT Graph yang memperlihatkan hubungan komunikasi antar-Node.*
 
 Struktur komunikasi yang ditampilkan:
 
@@ -762,7 +762,7 @@ Keterangan:
 
 ![Hasil RQT Graph](RQT%20graph_ROS2.png)
 
-*Gambar 4. RQT Graph yang dijalankan pada lingkungan Ubuntu 24.04.*
+*Gambar 5. RQT Graph yang dijalankan pada lingkungan Ubuntu 24.04.*
 
 Pada tampilan RQT Graph, namespace `/wheelchair` merupakan pengelompokan Topic dan bukan Node tambahan.
 
@@ -798,7 +798,7 @@ Pemeriksaan tersebut membantu mengidentifikasi apakah permasalahan berasal dari 
 
 ![Dokumentasi Debugging](debugging-topic-check.png)
 
-*Gambar 5. Dokumentasi proses debugging dan pemeriksaan komunikasi antara Node Publisher dan Subscriber melalui ROS 2 Topic.*
+*Gambar 6. Dokumentasi proses debugging dan pemeriksaan komunikasi antara Node Publisher dan Subscriber melalui ROS 2 Topic.*
 
 ---
 
