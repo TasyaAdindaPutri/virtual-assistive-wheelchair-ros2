@@ -779,9 +779,9 @@ Pemeriksaan dilakukan menggunakan:
 
 Pemeriksaan tersebut membantu mengidentifikasi apakah permasalahan berasal dari pengiriman pesan, penerimaan pesan, atau pemrosesan pada GUI.
 
-![Debugging](docs/images/debug-publisher-status.jpg)
+![Dokumentasi Debugging](debugging-topic-check.png)
 
-*Gambar 5. Dokumentasi tahap debugging selama proses pengembangan.*
+*Gambar 5. Dokumentasi proses debugging dan pemeriksaan komunikasi antara Node Publisher dan Subscriber melalui ROS 2 Topic.*
 
 ---
 
