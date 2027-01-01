@@ -702,7 +702,7 @@ Kedua file tersebut merupakan implementasi Node Publisher dan Subscriber yang di
 
 ### Screenshot Tree Folder Package
 
-![Tree Folder Package](./tree folder package_ROS2.png)
+![Tree Folder Package](./tree%20folder%20package_ROS2.png)
 
 *Gambar 3. Struktur folder package virtual_wheelchair pada workspace ROS 2 Jazzy.*
 
