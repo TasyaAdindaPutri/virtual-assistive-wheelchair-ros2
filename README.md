@@ -62,7 +62,7 @@ Proyek ini disusun secara berkelompok oleh mahasiswa Program Studi Teknik Biomed
 **Program Studi:** Teknik Biomedis  
 **Institusi:** Institut Teknologi Sumatera
 
-**Dosen Penguji:**
+**Dosen Pengampu:**
 - Amir Faisal, Ph.D.
 - Ir. Yusuf Maulana, S.T., M.Sc.
 - Muhammad Wildan Gifari, Ph.D.
@@ -825,27 +825,7 @@ Video ini memperlihatkan penggunaan keyboard sebagai input device, komunikasi an
 
 ---
 
-# 17. KESESUAIAN DENGAN SOAL UAS
-
-Proyek Virtual Assistive Wheelchair disusun untuk memenuhi spesifikasi tugas Ujian Akhir Semester mata kuliah Robotika Medis.
-
-| Ketentuan UAS | Implementasi |
-|---|---|
-| Minimal dua Node ROS 2 | keyboard_publisher dan wheelchair_subscriber |
-| Node Publisher menerima input device | Keyboard laptop |
-| Node Subscriber menghasilkan output | Tampilan simulasi pada layar |
-| Dokumentasi anggota kelompok | Bagian profil kelompok |
-| Pendahuluan proyek | Bagian pendahuluan |
-| Langkah instalasi ROS | Bagian instalasi |
-| Pembuatan package dan Node | Bagian implementasi |
-| Cara menjalankan Node | Bagian pengoperasian |
-| Screenshot tree package | Bagian struktur package |
-| Screenshot RQT Graph | Bagian RQT Graph |
-| Catatan kendala | Bagian troubleshooting |
-
----
-
-# 18. KESIMPULAN
+# 17. KESIMPULAN
 
 Proyek Virtual Assistive Wheelchair merupakan implementasi simulasi sistem kendali kursi roda virtual menggunakan ROS 2. Sistem menggunakan dua Node utama, yaitu `keyboard_publisher` dan `wheelchair_subscriber`, yang berkomunikasi melalui Topic `/wheelchair/cmd_vel` menggunakan tipe pesan `geometry_msgs/msg/Twist`.
 
@@ -855,7 +835,7 @@ Melalui proyek ini, konsep komunikasi Publisher dan Subscriber, pembuatan packag
 
 ---
 
-# 19. REFERENSI
+# 18. REFERENSI
 
 1. ROS 2 Documentation — Jazzy: https://docs.ros.org/en/jazzy/index.html
 2. ROS 2 — Creating a Package: https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
