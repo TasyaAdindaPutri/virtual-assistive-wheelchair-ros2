@@ -36,13 +36,14 @@ Institut Teknologi Sumatera (ITERA)
 10. Implementasi Source Code
 11. Cara Menjalankan Sistem
 12. Pengujian Sistem
-13. RQT Graph
-14. Kendala dan Troubleshooting
-15. Keterbatasan dan Pengembangan
-16. Video Demonstrasi
-17. DOWNLOAD FILE PROJECT ROS 2
-18. Kesimpulan
-19. Referensi
+13. STRUKTUR FOLDER PACKAGE
+14. RQT Graph
+15. Kendala dan Troubleshooting
+16. Keterbatasan dan Pengembangan
+17. Video Demonstrasi
+18. DOWNLOAD FILE PROJECT ROS 2
+19. Kesimpulan
+20. Referensi
 
 ---
 
@@ -691,13 +692,28 @@ Subscription count: 1
 *Gambar 2. Hasil visualisasi Controller dan Hospital Simulator.*
 ---
 
-# 13. RQT GRAPH
+## 13. STRUKTUR FOLDER PACKAGE
+
+Package ROS 2 yang digunakan dalam proyek Virtual Assistive Wheelchair bernama `virtual_wheelchair`. Package ini dikembangkan menggunakan build system `ament_python`.
+
+Struktur package terdiri atas konfigurasi package, resource marker, file pengujian, serta dua program utama, yaitu `keyboard_publisher.py` dan `wheelchair_subscriber.py`.
+
+Kedua file tersebut merupakan implementasi Node Publisher dan Subscriber yang digunakan dalam sistem simulasi kursi roda virtual.
+
+### Screenshot Tree Folder Package
+
+![Tree Folder Package](./tree folder package_ROS2.png)
+
+*Gambar 3. Struktur folder package virtual_wheelchair pada workspace ROS 2 Jazzy.*
+
+
+# 14. RQT GRAPH
 
 RQT Graph merupakan tools ROS 2 yang digunakan untuk memvisualisasikan hubungan komunikasi antar-Node dan Topic.
 
 Pada proyek Virtual Assistive Wheelchair, terdapat dua Node utama yang saling terhubung melalui Topic `/wheelchair/cmd_vel`.
 
-## 13.1 Menjalankan RQT Graph
+## 14.1 Menjalankan RQT Graph
 
 Pastikan kedua Node Publisher dan Subscriber sedang berjalan.
 
@@ -719,7 +735,7 @@ Pada jendela RQT Graph:
 2. Tekan Refresh jika diperlukan.
 3. Pastikan kedua Node dan Topic terlihat.
 
-## 13.2 Hasil RQT Graph
+## 14.2 Hasil RQT Graph
 
 ![Hasil RQT Graph](./RQT_graph_ROS2.png)
 
@@ -742,7 +758,7 @@ Keterangan:
 - `/wheelchair/cmd_vel`: Topic komunikasi.
 - `/wheelchair_subscriber`: Node Subscriber.
 
-## 13.3 Dokumentasi Pengujian RQT Graph
+## 14.3 Dokumentasi Pengujian RQT Graph
 
 ![Hasil RQT Graph](RQT%20graph_ROS2.png)
 
@@ -752,7 +768,7 @@ Pada tampilan RQT Graph, namespace `/wheelchair` merupakan pengelompokan Topic d
 
 ---
 
-# 14. KENDALA DAN TROUBLESHOOTING
+# 15. KENDALA DAN TROUBLESHOOTING
 
 Selama proses pengembangan, terdapat beberapa kendala teknis yang ditemui.
 
@@ -786,9 +802,9 @@ Pemeriksaan tersebut membantu mengidentifikasi apakah permasalahan berasal dari 
 
 ---
 
-# 15. KETERBATASAN DAN PENGEMBANGAN
+# 16. KETERBATASAN DAN PENGEMBANGAN
 
-## 15.1 Keterbatasan Sistem
+## 16.1 Keterbatasan Sistem
 
 1. Sistem masih berupa simulasi 2D dan belum terhubung dengan kursi roda fisik.
 2. Input utama masih menggunakan keyboard.
@@ -797,7 +813,7 @@ Pemeriksaan tersebut membantu mengidentifikasi apakah permasalahan berasal dari 
 5. Sistem belum menggunakan navigasi otonom maupun sensor pendeteksi rintangan.
 6. Sistem belum diuji sebagai perangkat medis untuk penggunaan klinis.
 
-## 15.2 Pengembangan Selanjutnya
+## 16.2 Pengembangan Selanjutnya
 
 Beberapa pengembangan yang dapat dilakukan:
 - Penambahan joystick sebagai alternatif input device.
@@ -808,7 +824,7 @@ Beberapa pengembangan yang dapat dilakukan:
 
 ---
 
-# 16. VIDEO DEMONSTRASI
+# 17. VIDEO DEMONSTRASI
 
 Video berikut menampilkan penjelasan dan demonstrasi proyek Virtual Assistive Wheelchair.
 
@@ -824,7 +840,7 @@ Video ini memperlihatkan penggunaan keyboard sebagai input device, komunikasi an
 
 ---
 
-## 17. DOWNLOAD FILE PROJECT ROS 2
+## 18. DOWNLOAD FILE PROJECT ROS 2
 
 Source code lengkap proyek Virtual Assistive Wheelchair
 juga disediakan dalam bentuk file ZIP agar dapat diunduh
@@ -843,7 +859,7 @@ Setelah diunduh, ekstrak package ke dalam folder `src`
 pada workspace ROS 2, kemudian lakukan build menggunakan
 perintah `colcon build --symlink-install`.
 
-# 18. KESIMPULAN
+# 19. KESIMPULAN
 
 Proyek Virtual Assistive Wheelchair merupakan implementasi simulasi sistem kendali kursi roda virtual menggunakan ROS 2. Sistem menggunakan dua Node utama, yaitu `keyboard_publisher` dan `wheelchair_subscriber`, yang berkomunikasi melalui Topic `/wheelchair/cmd_vel` menggunakan tipe pesan `geometry_msgs/msg/Twist`.
 
@@ -853,7 +869,7 @@ Melalui proyek ini, konsep komunikasi Publisher dan Subscriber, pembuatan packag
 
 ---
 
-# 19. REFERENSI
+# 20. REFERENSI
 
 1. ROS 2 Documentation — Jazzy: https://docs.ros.org/en/jazzy/index.html
 2. ROS 2 — Creating a Package: https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
