@@ -40,8 +40,9 @@ Institut Teknologi Sumatera (ITERA)
 14. Kendala dan Troubleshooting
 15. Keterbatasan dan Pengembangan
 16. Video Demonstrasi
-17. Kesimpulan
-18. Referensi
+17. DOWNLOAD FILE PROJECT ROS 2
+18. Kesimpulan
+19. Referensi
 
 ---
 
@@ -823,7 +824,26 @@ Video ini memperlihatkan penggunaan keyboard sebagai input device, komunikasi an
 
 ---
 
-# 17. KESIMPULAN
+## 17. DOWNLOAD FILE PROJECT ROS 2
+
+Source code lengkap proyek Virtual Assistive Wheelchair
+juga disediakan dalam bentuk file ZIP agar dapat diunduh
+dan digunakan kembali untuk proses pembelajaran maupun
+pengembangan lebih lanjut.
+
+File ZIP mencakup package ROS 2 beserta konfigurasi,
+source code Node Publisher dan Subscriber, serta file
+pendukung lainnya.
+
+**Download Project:**
+
+[Download Virtual Assistive Wheelchair ROS 2 Package (.ZIP)](./virtual_wheelchair_ros2_package.zip)
+
+Setelah diunduh, ekstrak package ke dalam folder `src`
+pada workspace ROS 2, kemudian lakukan build menggunakan
+perintah `colcon build --symlink-install`.
+
+# 18. KESIMPULAN
 
 Proyek Virtual Assistive Wheelchair merupakan implementasi simulasi sistem kendali kursi roda virtual menggunakan ROS 2. Sistem menggunakan dua Node utama, yaitu `keyboard_publisher` dan `wheelchair_subscriber`, yang berkomunikasi melalui Topic `/wheelchair/cmd_vel` menggunakan tipe pesan `geometry_msgs/msg/Twist`.
 
@@ -833,7 +853,7 @@ Melalui proyek ini, konsep komunikasi Publisher dan Subscriber, pembuatan packag
 
 ---
 
-# 18. REFERENSI
+# 19. REFERENSI
 
 1. ROS 2 Documentation — Jazzy: https://docs.ros.org/en/jazzy/index.html
 2. ROS 2 — Creating a Package: https://docs.ros.org/en/jazzy/Tutorials/Beginner-Client-Libraries/Creating-Your-First-ROS2-Package.html
